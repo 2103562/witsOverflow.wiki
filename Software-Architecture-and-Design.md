@@ -12,7 +12,7 @@
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramHomepage.jpg" width="900" height="600">
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramAccountPage.jpg" width="900" height="600">
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramAskAQuestionPage.jpg" width="900" height="600">
-<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramViewQandA.jpg" width="1100" height="500">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramViewQandA.jpg" width="1100" height="600">
 
 ### Physical View: Deployment Diagram
 
