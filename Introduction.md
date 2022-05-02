@@ -1,3 +1,0 @@
-## Welcome to the Wits Overflow wiki by Runtime Terror!
-
-Wits Overflow is an online forum where users can ask and answer questions. When registering, users are given the option to sign up as a general user, or as a moderator. As a general user, they will be able to ask and answer a question, as well as vote on an answer to a question. As a moderator, the user will also be able to moderate questions, delete answers, and close questions. The purpose of this website is to encourage users to ask for help when they are uncertain.
