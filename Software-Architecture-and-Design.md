@@ -1,0 +1,20 @@
+## Sprint 1
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Screenshot%20(311).png" width="700" height="400">
+
+## Sprint 2
+
+### Logical View: Class Diagram
+
+### Development View: Component Diagram
+
+### Process View: Activity/Sequence Diagrams
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/ActivityDiagramRegisterLogin.jpg" width="900" height="600">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramHomepage.jpg" width="900" height="600">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramAccountPage.jpg" width="900" height="600">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramAskAQuestionPage.jpg" width="900" height="600">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/SequenceDiagramViewQandA.jpg" width="900" height="600">
+
+### Physical View: Deployment Diagram
+
+### Scenarios: Use Case Diagram
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/UseCaseDiagram.jpg" width="750" height="750">
