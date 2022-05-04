@@ -6,6 +6,7 @@
 ### Logical View: Class Diagram
 
 ### Development View: Component Diagram
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/ComponentDiagram.jpg" width="900" height="400">
 
 ### Process View: Activity/Sequence Diagrams
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/ActivityDiagramRegisterLogin.jpg" width="900" height="600">
