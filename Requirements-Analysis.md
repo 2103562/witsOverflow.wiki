@@ -24,7 +24,7 @@
 * Edit personal details: Display Name, Full Name, Phone Number, Password, Display Picture
 * Delete Account
 * Logout
-## User Stories with Acceptance Tests and Tasks Sprint 1
+## User Stories with Acceptance Criteria and Tasks Sprint 1
 ### Homepage
 * As a user, I can view the latest and top questions available on my homepage, to get a deeper understanding of a topic and see what’s popular.
     * Given I am a user when I open the website then I can view the latest and top questions available on my homepage, to get a deeper understanding of a topic and see what’s popular.
@@ -49,7 +49,7 @@
 * As a registered user I can navigate to the question page by clicking the “add question” button and type my question but cannot post it yet.
     * Given that I am a registered user, when I navigate to the question page and click the “add question” button then I am able to type my question but cannot post it yet.
 * Tasks: add button to the home page, design the questions page layout 
-## User Stories with Acceptance Tests and Tasks Sprint 2
+## User Stories with Acceptance Criteria and Tasks Sprint 2
 ### View and Answer questions
 * As a registered user, I can view all the questions asked to see what help other users need.
     * Given I am a registered user, when I successfully login and navigate to the "View All" page, then I can see all the questions asked by other users.
