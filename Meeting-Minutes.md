@@ -28,6 +28,14 @@ Date: 11 April in person
 * More communication
 * Better delegation 
 ### Meeting 4 - Sprint 2 review and Sprint 3 planning (with client)
-Date:
+Date: 08 May on Microsoft teams
+* Demo to client what is completed
+    * Login/Registration/Home page - functionality completed
+    * Account page - able to update user information ???
+    * Ask a question functionality completed ???
+    * View questions and answers page - functionality completed, design to be changed
+    * tags completed
+    * voting completed ????
+    * Mark an answer as correct ????
 ### Meeting 5 - Sprint 2 retrospective
-Date:
+Date: 09 May in person
