@@ -37,5 +37,11 @@ Date: 08 May on Microsoft teams
     * tags completed
     * voting completed ????
     * Mark an answer as correct ????
+* Plan for sprint 3
+    * Code to be completed
+        * Answer questions
+        * Add green tick for correct question
+        * Search bar functionality
+        * Make sub-comments
 ### Meeting 5 - Sprint 2 retrospective
 Date: 09 May in person
