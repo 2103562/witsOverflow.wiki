@@ -34,8 +34,8 @@ Date: 08 May on Microsoft teams
     * Account page - able to update user information ???
     * Ask a question functionality completed ???
     * View questions and answers page - functionality completed, design to be changed
-    * tags completed
-    * voting completed ????
+    * Tags completed
+    * Voting completed ????
     * Mark an answer as correct ????
 * Plan for sprint 3
     * Code to be completed
