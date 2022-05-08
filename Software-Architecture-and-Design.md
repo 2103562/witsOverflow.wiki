@@ -4,7 +4,7 @@
 ## Sprint 2
 
 ### Logical View: Class Diagram
-https://github.com/2103562/witsOverflow/blob/main/wiki_image/Class%20Diagram.jpg
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Class%20Diagram.jpg" width="900" height="400">
 
 ### Development View: Component Diagram
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/ComponentDiagram.jpg" width="900" height="400">
