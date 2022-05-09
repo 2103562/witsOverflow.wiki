@@ -61,7 +61,7 @@
     * Given that the user is signed in and on the account page, when the user edits their details and clicks the “Save changes” button, then their account details should be updated.
 * As a registered user, I can delete my account in order to remove my account from the Wits Overflow database.
     * Given that the user is signed in and on the account page, when the user clicks the “Delete Account” button, then their account should be deleted from the Wits Overflow database.
-* Tasks: Code for editing user's information, user must be able to delete their account but their questions/answers must remain on the website.
+* Tasks: Code for editing user's information - validation
 ### Tags
 * As a registered user, I can use the search bar or click on a "tag" that will filter the questions to provide me with only what I am looking for.
     * Given I am a registered user, when I use the search bar or click on a tag, then the questions will be filtered and I will be provided with only the information I am looking for.
