@@ -44,4 +44,5 @@ Date: 08 May on Microsoft teams
         * Search bar functionality
         * Make sub-comments
 ### Meeting 5 - Sprint 2 retrospective
-Date: 09 May in person
+Date: 09 May on Whatsapp
+We as a group need to work on improving communication and delegation of work, as well as starting work earlier. 
