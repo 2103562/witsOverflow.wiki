@@ -72,7 +72,7 @@
 * As a registered user, I can upvote or downvote an answer to let other users know if I found the answer helpful.
     * Given I am a registered user, when I successfully login and navigate to an answer then I can upvote or downvote an answer to let other users know if I found the answer helpful.
 * Tasks: code upvote and downvote.
-### Mark an answer as correct
-* As a registered user who asked a question, I can mark an answer, to my question, as correct to show that I found the response helpful.
-    * Given I am a registered user, when I successfully login, navigate to my question and find a helpful response then I can mark the answer as correct.
-* Tasks: Code for marking an answer as correct.
+### Homepage functionality
+As a user, I can view the latest and top questions available on my homepage, to get a deeper understanding of a topic and see what’s popular.
+    * Given I am a user when I open the website then I can view the latest and top questions available on my homepage, to get a deeper understanding of a topic and see what’s popular.
+* Tasks: top questions and latest questions 
