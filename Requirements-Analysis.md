@@ -111,3 +111,26 @@
 * As a registered user, I can upvote or downvote an question to show my opinion.
     * Given I am a registered user, when I successfully login and navigate to a question then I can upvote or downvote the question.
 * Tasks: code upvote and downvote questions.
+
+## User Stories with Acceptance Criteria and Tasks Sprint 4
+
+### Achieve badges
+* As a registered user, I can achieve badges on answers.
+    * Given I am a registered user, when I successfully login and answer questions, then I can achieve badges on my answers.
+* Tasks: Add achievement badges.
+
+### Moderate questions
+* As a registered user, I can moderate questions to ensure questions stay relevant and appropriate.
+    * Given I am a registered user, when I successfully sign up as a moderator and login, then I can see all the questions asked by other users and moderate them.
+* Tasks: Check if users' are registered as a moderator, and then add a Delete button to the Question List page for moderators.
+
+### Moderate answers
+* As a registered user, I can moderate answers to ensure answers stay relevant and appropriate.
+    * Given that the user is signed in as a moderator, when another user answers a question, then they can moderate answers.
+* Tasks: Check if users' are registered as a moderator, and then add a Delete button next to users' answers for moderators. 
+
+### Comments
+* As a registered user, I can comment on answers that are posted by other users.
+    * Given I am a registered user, when I successfully login and navigate to people's answers, then I can comment my opinions on their answers.
+* Tasks: Add a comment section for every question that users answer.
+
