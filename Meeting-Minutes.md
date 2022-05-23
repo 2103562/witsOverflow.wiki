@@ -18,9 +18,9 @@ Date: 8 April in person
 * Circle CI 
 * Plan for sprint 2
     * Code to be completed
-        * Tags/filters for questions/answers
+        * Tags for questions
         * View and answer questions
-        * Edit account details
+        * Update password
         * Vote on questions
         * Allow question asker to mark a solution as correct
 ### Meeting 3 – Sprint 1 retrospective
@@ -30,19 +30,40 @@ Date: 11 April in person
 ### Meeting 4 - Sprint 2 review and Sprint 3 planning (with client)
 Date: 08 May on Microsoft teams
 * Demo to client what is completed
-    * Login/Registration/Home page - functionality completed
-    * Account page - able to update user information ???
-    * Ask a question functionality completed ???
+    * Login/Registration/Homepage - functionality completed
+    * Account page - update password
+    * Ask a question functionality completed
     * View questions and answers page - functionality completed, design to be changed
-    * Tags completed
-    * Voting completed ????
-    * Mark an answer as correct ????
+    * Tags
 * Plan for sprint 3
     * Code to be completed
         * Answer questions
-        * Add green tick for correct question
+        * Mark answer as correct
         * Search bar functionality
         * Make sub-comments
 ### Meeting 5 - Sprint 2 retrospective
 Date: 09 May on Whatsapp
-We as a group need to work on improving communication and delegation of work, as well as starting work earlier. 
+* We as a group need to work on improving communication and delegation of work, as well as starting work earlier.
+### Meeting 6 - Sprint 3 review and Sprint 4 planning (with client)
+Date: 22 May on Microsoft teams
+* Demo to client what is completed
+    * Login/Registration/Home page - functionality completed
+    * Account page - able to update password, can view question history, mark an answer as correct
+    * Ask a question functionality completed, tag questions
+    * View questions and answers page - functionality completed
+    * Answer questions 
+    * Voting
+* Plan for sprint 3
+    * Code to be completed
+        * Badges/achievements
+        * Moderate questions
+        * Moderate answers
+        * Make sub-comments
+### Meeting 7 - Sprint 3 retrospective
+Date: 23 May on Whatsapp
+* Communication has improved from previous sprints
+* Need to work on time management
+* We will be setting pre deadlines for tasks to ensure we get everything working on time
+* Suggested to have separate teams working on the database and on the code
+* Support - we have helped each other more and worked better as a group
+
