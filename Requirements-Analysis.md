@@ -1,32 +1,3 @@
-## Functional requirements
-* Registration – the user should be able to fill in the required information and be added into the database.
-* Login – after successfully registering, the user should be able to login as a general user or a moderator.
-* Manage profile – the user should be able to change their personal information such as username or profile picture.
-* Ask/answer – the user should be able to ask and answer questions.
-* Comment/vote – the user should be able to comment and vote on questions and answers.
-* Mark answers as correct – the user asking the question should be able to mark answers to their question as correct.
-* Moderate – the moderators should be able to moderate questions and answers.
-* Achievements – the user should be able to earn achievements for participating in the forum.
-* Logout – the user should be able to successfully log out once they are done.
-
-## Non-functional requirements
-* The system should be user-friendly, simple, and easy to understand.
-* The system should be secure.
-* The system should be reliable, no bugs, crashing, etc.
-* The system should work smoothly and not be affected when the number of users increase.
-
-## Use Cases
-* Login/Register
-* Ask/answer questions
-* Filter using search bar/tags
-* Vote on questions and answers
-* Mark answers as correct (User asking question)
-* Moderate questions and answers (Moderator)
-* Earn achievements for participating in the forum
-* Edit personal details: Display Name, Full Name, Phone Number, Password, Display Picture
-* Delete Account
-* Logout
-
 ## User Stories with Acceptance Criteria and Tasks Sprint 1
 ### Homepage
 * As a user, I can view the latest and top questions available on my homepage, to get a deeper understanding of a topic and see what’s popular.
@@ -60,6 +31,7 @@
 * Tasks: add button to the home page, design the questions page layout 
 
 ## User Stories with Acceptance Criteria and Tasks Sprint 2
+
 ### Registration
 * As a new user, I can enter my information and click "Sign up" to become a registered user and access more features of the website.
     * Given I am a new user, when I enter my information and click "Sign up", then I can access more features of the website.
@@ -78,7 +50,7 @@
 ### Tags
 * As a registered user, I can use the search bar or click on a "tag" that will filter the questions to provide me with only what I am looking for.
     * Given I am a registered user, when I use the search bar or click on a tag, then the questions will be filtered and I will be provided with only the information I am looking for.
-* Tasks: Code search bar and tags to allow filtering of questions.
+* Tasks: Code tags to categorize questions/answers.
 
 ### Vote on answers
 * As a registered user, I can upvote or downvote an answer to let other users know if I found the answer helpful.
@@ -115,8 +87,8 @@
 ## User Stories with Acceptance Criteria and Tasks Sprint 4
 
 ### Achieve badges
-* As a registered user, I can achieve badges on answers.
-    * Given I am a registered user, when I successfully login and answer questions, then I can achieve badges on my answers.
+* As a registered user, I can achieve badges to track my participation/interaction.
+    * Given I am a registered user, when I successfully login and interact with the system, then I can achieve badges.
 * Tasks: Add achievement badges.
 
 ### Moderate questions
@@ -130,7 +102,12 @@
 * Tasks: Check if users' are registered as a moderator, and then add a Delete button next to users' answers for moderators. 
 
 ### Comments
-* As a registered user, I can comment on answers that are posted by other users.
+* As a registered user, I can comment on answers that are posted by other users to give my opinion.
     * Given I am a registered user, when I successfully login and navigate to people's answers, then I can comment my opinions on their answers.
 * Tasks: Add a comment section for every question that users answer.
+
+### Delete account
+* As a registered user, I can delete my account if I no longer want to use the website.
+    * Given I am a registered user, when I delete my account, then I will no longer be able to use all the features of the website.
+* Tasks: Code delete account
 
