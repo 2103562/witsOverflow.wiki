@@ -1,7 +1,7 @@
-## Sprint 1
+## Overview
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Screenshot%20(311).png" width="700" height="400">
 
-## Sprint 2
+## 4 + 1 Architectural View Model
 
 ### Logical View: Class Diagram
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Class%20Diagram.jpg" width="900" height="700">
