@@ -66,4 +66,11 @@ Date: 23 May on Whatsapp
 * We will be setting pre deadlines for tasks to ensure we get everything working on time
 * Suggested to have separate teams working on the database and on the code
 * Support - we have helped each other more and worked better as a group
+### Meeting 8 - Sprint 4 review (with client)
+Date: 05 June on Microsoft teams
+* Demo to client all user stories
+* Client was happy with the project
+### Meeting 9 - Sprint 4 retrospective
+Date: 05 June on Whatsapp
+* Worked okay as a group, project is completed, could have had better time management
 
