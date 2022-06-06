@@ -86,11 +86,6 @@
 
 ## User Stories with Acceptance Criteria and Tasks Sprint 4
 
-### Achieve badges
-* As a registered user, I can achieve badges to track my participation/interaction.
-    * Given I am a registered user, when I successfully login and interact with the system, then I can achieve badges.
-* Tasks: Add achievement badges.
-
 ### Moderate questions
 * As a registered user, I can moderate questions to ensure questions stay relevant and appropriate.
     * Given I am a registered user, when I successfully sign up as a moderator and login, then I can see all the questions asked by other users and moderate them.
