@@ -4,7 +4,7 @@
 ## 4 + 1 Architectural View Model
 
 ### Logical View: Class Diagram
-<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Class%20Diagram.jpg" width="900" height="700">
+<img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/Class%20Diagram1.jpg" width="900" height="700">
 
 ### Development View: Component Diagram
 <img src="https://github.com/2103562/witsOverflow/blob/main/wiki_image/ComponentDiagram.jpg" width="900" height="400">
