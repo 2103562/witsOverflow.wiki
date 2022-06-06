@@ -94,12 +94,12 @@
 ### Moderate questions
 * As a registered user, I can moderate questions to ensure questions stay relevant and appropriate.
     * Given I am a registered user, when I successfully sign up as a moderator and login, then I can see all the questions asked by other users and moderate them.
-* Tasks: Check if users' are registered as a moderator, and then add a Delete button to the Question List page for moderators.
+* Tasks: Add a Delete button to the Question List page for moderators.
 
 ### Moderate answers
 * As a registered user, I can moderate answers to ensure answers stay relevant and appropriate.
     * Given that the user is signed in as a moderator, when another user answers a question, then they can moderate answers.
-* Tasks: Check if users' are registered as a moderator, and then add a Delete button next to users' answers for moderators. 
+* Tasks: Add a Delete button next to users' answers for moderators to remove an answer.
 
 ### Comments
 * As a registered user, I can comment on answers that are posted by other users to give my opinion.
@@ -110,4 +110,9 @@
 * As a registered user, I can delete my account if I no longer want to use the website.
     * Given I am a registered user, when I delete my account, then I will no longer be able to use all the features of the website.
 * Tasks: Code delete account
+
+### Search bar
+* As a user, I can use the search bar to filter through questions.
+    * Given I am a user, when I use the search bar and click search, then the questions will be filtered.
+* Tasks: Code search bar
 
